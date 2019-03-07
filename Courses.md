@@ -1,0 +1,1 @@
+https://openclassrooms.com/fr/courses/4055451-modelisez-et-implementez-une-base-de-donnees-relationnelle-avec-uml/4459210-creez-votre-base-de-donnees-entierement-avec-sql
